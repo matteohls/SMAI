@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Smartschool AI",
+  "version": "1.2.1",
+  "description": "Mistral AI knop in Smartschool topnavigatie",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://*.smartschool.be/*",
+    "https://api.mistral.ai/*"
+    
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.smartschool.be/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+  
+}
+
